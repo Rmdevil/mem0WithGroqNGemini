@@ -3,3 +3,4 @@ google-genai
 qdrant-client
 python-dotenv
 groq
+spacy
